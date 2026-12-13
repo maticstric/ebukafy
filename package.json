@@ -4,7 +4,7 @@
   "description": "A collection of tools used to covert html or txt files into ebooks.",
   "main": "index.js",
   "dependencies": {
-    "archiver": "^5.1.0",
+    "archiver": "^8.0.0",
     "minimist": "^1.2.5",
     "smartquotes": "^2.3.2"
   },
